@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -132,59 +131,63 @@
     <header>
       <span class="badge">Documento Legal</span>
       <h1>Política de Privacidade — NM Ranching Manager</h1>
-      <p class="updated-at"><strong>Última atualização:</strong> Novembro de 2026</p>
+      <p class="updated-at"><strong>Última atualização:</strong> Dezembro de 2026</p>
     </header>
 
     <p class="intro">
-      O <strong>NM Ranching Manager</strong> foi desenvolvido sob uma arquitetura <strong>offline-first</strong> (funcionamento prioritariamente local), com o compromisso de respeitar a privacidade e a autonomia do produtor rural sobre suas informações. Esta Política de Privacidade explica como os dados e as permissões do dispositivo são tratados durante o uso do aplicativo.
+      O <strong>NM Ranching Manager</strong> foi desenvolvido sob uma arquitetura <strong>offline-first</strong> (funcionamento prioritariamente local), com o compromisso de respeitar a privacidade, o sigilo comercial e a autonomia do produtor rural sobre suas informações. Esta Política de Privacidade explica como os dados e as permissões do dispositivo são tratados durante o uso do aplicativo.
     </p>
 
     <section>
-      <h2>1. Armazenamento Local e Ausência de Servidores Próprios</h2>
+      <h2>1. Armazenamento Local, Perfil de Acesso e Ausência de Servidores Próprios</h2>
       <p>
-        O aplicativo não mantém servidores próprios para coleta, armazenamento ou processamento remoto dos dados da sua propriedade. Todos os registros operacionais, financeiros, sanitários, reprodutivos e cadastrais são gravados exclusivamente no banco de dados local (<strong>SQLite</strong>) e no armazenamento interno do seu próprio smartphone.
+        O aplicativo não mantém servidores próprios para coleta, armazenamento ou processamento remoto dos dados da sua propriedade. Todos os registros operacionais, financeiros, sanitários, reprodutivos e cadastrais — bem como o perfil local de acesso do usuário titular — são gravados exclusivamente no banco de dados local (<strong>SQLite</strong>) e no armazenamento interno do seu próprio smartphone. O encerramento ou troca de sessão nas configurações do aplicativo apenas fecha o acesso ativo, mantendo intactos os dados armazenados localmente no dispositivo.
       </p>
     </section>
 
     <section>
-      <h2>2. Dados Inseridos pelo Usuário</h2>
+      <h2>2. Dados Inseridos e Processados Localmente pelo Usuário</h2>
       <p>
-        Para o funcionamento da gestão agropecuária, o aplicativo armazena localmente as informações inseridas por você, incluindo:
+        Para o funcionamento da gestão agropecuária, o aplicativo armazena e processa localmente as informações inseridas por você, incluindo:
       </p>
       <ul>
-        <li><strong>Dados de manejo e operação:</strong> Lotes, identificação individual de animais, pesagens, eventos sanitários, reprodutivos e movimentações financeiras.</li>
-        <li><strong>Dados cadastrais de terceiros:</strong> Informações de pecuaristas, parceiros e fornecedores (como nome, razão social, CPF/CNPJ e dados de contato) cadastrados por você para controle operacional.</li>
-        <li><strong>Notas e Registros:</strong> Anotações de texto, fotografias, vídeos e gravações de voz criados ou anexados por você dentro do aplicativo.</li>
+        <li><strong>Dados de manejo, loteamento e ciclo produtivo:</strong> Lotes (incluindo área opcional de pasto em hectares para cálculo local de taxa de lotação em cabeças/ha e UA/ha), cadastro individual ou em massa de animais (incluindo registros com data de nascimento ou sexo não informados), pesagens, eventos sanitários, reprodutivos, movimentações ou apartações entre lotes e registros de baixa/saída (venda, morte ou consumo).</li>
+        <li><strong>Dados financeiros, patrimoniais e simulações:</strong> Receitas, despesas, rateios individuais por cabeça ou lote, histórico de valorização do rebanho e cenários projetados no <em>Simulador de Viabilidade Pecuária</em>, todos calculados integralmente no dispositivo.</li>
+        <li><strong>Dados cadastrais do titular e de terceiros:</strong> Informações do próprio produtor titular, pecuaristas, parceiros, compradores e fornecedores (como nome, razão social, CPF/CNPJ e dados de contato) cadastrados por você para controle operacional.</li>
+        <li><strong>Notas, Assuntos, Tags e Registros Multimídia:</strong> Anotações de texto organizadas por tipos de assuntos e marcadores (<em>#tags</em>), links externos, fotografias, vídeos e gravações de voz criados ou anexados por você dentro do aplicativo.</li>
       </ul>
     </section>
 
     <section>
-      <h2>3. Permissões do Dispositivo Utilizadas</h2>
+      <h2>3. Permissões do Dispositivo e Recursos Acessados</h2>
       <p>
-        O <strong>NM Ranching Manager</strong> solicita permissões sensíveis do sistema operacional apenas no momento em que você aciona funcionalidades específicas:
+        O <strong>NM Ranching Manager</strong> solicita permissões e recursos do sistema operacional apenas no momento em que você aciona funcionalidades específicas:
       </p>
       <ul>
-        <li><strong>Câmera:</strong> Utilizada exclusivamente sob sua ação direta para capturar fotos e vídeos na seção <em>Notas e Registros</em> ou para realizar a leitura ótica na funcionalidade <em>Compartilhar (Leitor de QR Code)</em>. Nenhuma imagem é capturada em segundo plano ou enviada a servidores externos.</li>
+        <li><strong>Câmera:</strong> Utilizada exclusivamente sob sua ação direta para capturar fotos e vídeos na seção <em>Notas e Registros</em> ou para realizar a leitura ótica na funcionalidade <em>Leitor de QR Code</em>. Nenhuma imagem é capturada em segundo plano ou enviada a servidores externos.</li>
         <li><strong>Microfone:</strong> Utilizado exclusivamente quando você inicia uma gravação de áudio dentro de uma anotação em <em>Notas e Registros</em>. Os arquivos de voz permanecem salvos apenas no armazenamento privado do aplicativo no seu dispositivo.</li>
-        <li><strong>Fotos, Vídeos e Armazenamento:</strong> Utilizados para importar mídias da galeria para suas notas, salvar relatórios em PDF e abrir anexos em aplicativos externos compatíveis (como a galeria ou reprodutores de vídeo do próprio aparelho).</li>
+        <li><strong>Fotos, Vídeos, Armazenamento e Documentos:</strong> Utilizados para importar mídias da galeria para suas notas, salvar relatórios em PDF, exportar ou importar pacotes portáteis de lote (<code>.nmrm</code>) e gerar ou restaurar arquivos locais de cópia de segurança.</li>
+        <li><strong>Área de Transferência (Clipboard):</strong> Acessada exclusivamente sob ação direta sua ao copiar um código de compartilhamento de lote ou ao abrir a tela de <em>Importar Lote</em> para detectar códigos válidos (<code>NMRM1:...</code>), sem envio do conteúdo da área de transferência a terceiros.</li>
       </ul>
     </section>
 
     <section>
-      <h2>4. Compartilhamento de Dados e Transferência via QR Code</h2>
+      <h2>4. Compartilhamento Voluntário de Dados (QR Code, Hash, Pacotes .nmrm e Relatórios)</h2>
       <p>
         O aplicativo não vende, aluga nem compartilha suas informações com terceiros, corretores de dados ou plataformas de publicidade. O compartilhamento ocorre apenas por iniciativa explícita sua nos seguintes casos:
       </p>
       <ul>
-        <li><strong>Compartilhar via QR Code (Dispositivo a Dispositivo):</strong> A funcionalidade <em>Compartilhar</em> gera um QR Code offline contendo os dados textuais de um registro específico (Lote, Animal, Pecuarista, Fornecedor ou Operação) para leitura direta pela câmera de outro smartphone que possua o <strong>NM Ranching Manager</strong> instalado, ou permite exportar a imagem do código pelo menu de compartilhamento do sistema operacional. Mídias pesadas (fotos, vídeos e áudios) não são incluídas no QR Code.</li>
-        <li><strong>Exportação de Arquivos e Mídias:</strong> Ao gerar relatórios em PDF ou tocar em uma imagem/vídeo anexo para visualizá-lo em um aplicativo externo do seu aparelho, o arquivo é entregue localmente ao aplicativo escolhido por você.</li>
+        <li><strong>Compartilhar via QR Code (Dispositivo a Dispositivo):</strong> Gera um QR Code offline contendo os dados textuais de um registro específico (Lote, Animal, Pecuarista, Fornecedor ou Operação) para leitura direta pela câmera de outro smartphone com o <strong>NM Ranching Manager</strong> instalado, ou permite exportar a imagem do código pelo menu de compartilhamento do sistema operacional.</li>
+        <li><strong>Compartilhamento e Importação de Lotes (Código Hash <code>NMRM1</code> e Pacote <code>.nmrm</code>):</strong> Permite exportar um lote e seus registros vinculados (pecuarista, animais e históricos de pesagem/sanidade) para envio via WhatsApp, e-mail ou outro meio de comunicação escolhido por você. Por padrão de sigilo comercial, valores financeiros dos animais e operações financeiras são omitidos da exportação, sendo incluídos apenas se você ativar expressamente essa opção antes de gerar o pacote. Mídias pesadas (fotos, vídeos e áudios) nunca são incluídas, e o destinatário visualiza previamente todos os itens que serão incluídos ou atualizados antes de confirmar a importação.</li>
+        <li><strong>Relatórios em PDF e Cards Visuais:</strong> Ao gerar relatórios em PDF ou cards resumidos para envio em mensageiros (como o WhatsApp), o arquivo ou imagem é gerado localmente e entregue apenas ao aplicativo escolhido por você.</li>
+        <li><strong>Canal Fale Conosco (Suporte):</strong> Ao utilizar a opção <em>Fale conosco</em>, o aplicativo aciona o cliente de e-mail ou aplicativo de mensagem do seu aparelho para encaminhar exclusivamente o conteúdo redigido voluntariamente por você para atendimento.</li>
       </ul>
     </section>
 
     <section>
-      <h2>5. Backup Opcional no Google Drive</h2>
+      <h2>5. Backup Opcional no Google Drive e Cópia Local</h2>
       <p>
-        Caso você opte por vincular sua Conta Google para realizar cópias de segurança, o aplicativo exportará o arquivo do banco de dados SQLite e as mídias vinculadas às suas anotações diretamente para o seu próprio <strong>Google Drive</strong> (utilizando comunicação criptografada em trânsito via APIs oficiais do Google). O desenvolvedor não possui acesso aos seus arquivos de backup nem às credenciais da sua conta.
+        Caso você opte por vincular sua Conta Google para realizar cópias de segurança, o aplicativo exportará o arquivo do banco de dados SQLite e as mídias vinculadas às suas anotações diretamente para o seu próprio <strong>Google Drive</strong> (utilizando comunicação criptografada em trânsito via APIs oficiais do Google). Você também pode exportar e restaurar arquivos locais de backup diretamente no aparelho. O desenvolvedor não possui acesso aos seus arquivos de backup nem às credenciais da sua conta.
       </p>
     </section>
 
@@ -198,7 +201,7 @@
     <section>
       <h2>7. Responsabilidade do Controlador e Conformidade com a LGPD</h2>
       <p>
-        Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD), você atua como controlador dos dados inseridos no aplicativo, inclusive no que se refere aos dados pessoais de terceiros (como pecuaristas e fornecedores) e ao compartilhamento voluntário de registros via QR Code, PDF ou backup em nuvem.
+        Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD), você atua como controlador dos dados inseridos no aplicativo, inclusive no que se refere aos dados pessoais de terceiros (como pecuaristas, parceiros, compradores e fornecedores) e ao compartilhamento voluntário de registros via QR Code, código Hash, pacote <code>.nmrm</code>, cards, PDF ou backup em nuvem.
       </p>
     </section>
 
@@ -206,14 +209,14 @@
       <h2>8. Exclusão de Dados e Revogação de Acesso</h2>
       <ul>
         <li><strong>Exclusão local:</strong> Você pode editar ou excluir qualquer registro, nota ou arquivo de mídia a qualquer momento dentro do aplicativo, o que remove permanentemente o item e seus arquivos físicos do armazenamento do aparelho. A desinstalação do aplicativo apaga toda a base local.</li>
-        <li><strong>Revogação do Google Drive:</strong> Você pode desconectar o backup dentro do aplicativo ou revogar a permissão de acesso do <strong>NM Ranching Manager</strong> a qualquer momento nas configurações de segurança da sua Conta Google.</li>
+        <li><strong>Revogação do Google Drive:</strong> Você pode desconectar o backup na tela de <em>Ajustes</em> do aplicativo ou revogar a permissão de acesso do <strong>NM Ranching Manager</strong> a qualquer momento nas configurações de segurança da sua Conta Google.</li>
       </ul>
     </section>
 
     <section>
       <h2>9. Alterações nesta Política e Contato</h2>
       <p>
-        Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias funcionais ou exigências legais, mantendo-se sempre disponível neste endereço. Em caso de dúvidas sobre privacidade ou proteção de dados, entre em contato pelo e-mail de suporte informado na página do aplicativo na loja.
+        Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias funcionais ou exigências legais, mantendo-se sempre disponível neste endereço. Em caso de dúvidas sobre privacidade ou proteção de dados, entre em contato pelo canal <em>Fale conosco</em> no aplicativo ou pelo e-mail de suporte informado na página do aplicativo na loja.
       </p>
     </section>
 
