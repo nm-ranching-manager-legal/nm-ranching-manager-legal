@@ -102,6 +102,14 @@
       color: var(--text-primary);
     }
 
+    code {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
     footer {
       margin-top: 36px;
       padding-top: 18px;
@@ -166,19 +174,20 @@
       <ul>
         <li><strong>Câmera:</strong> Utilizada exclusivamente sob sua ação direta para capturar fotos e vídeos na seção <em>Notas e Registros</em> ou para realizar a leitura ótica na funcionalidade <em>Leitor de QR Code</em>. Nenhuma imagem é capturada em segundo plano ou enviada a servidores externos.</li>
         <li><strong>Microfone:</strong> Utilizado exclusivamente quando você inicia uma gravação de áudio dentro de uma anotação em <em>Notas e Registros</em>. Os arquivos de voz permanecem salvos apenas no armazenamento privado do aplicativo no seu dispositivo.</li>
-        <li><strong>Fotos, Vídeos, Armazenamento e Documentos:</strong> Utilizados para importar mídias da galeria para suas notas, salvar relatórios em PDF, exportar ou importar pacotes portáteis de lote (<code>.nmrm</code>) e gerar ou restaurar arquivos locais de cópia de segurança.</li>
-        <li><strong>Área de Transferência (Clipboard):</strong> Acessada exclusivamente sob ação direta sua ao copiar um código de compartilhamento de lote ou ao abrir a tela de <em>Importar Lote</em> para detectar códigos válidos (<code>NMRM1:...</code>), sem envio do conteúdo da área de transferência a terceiros.</li>
+        <li><strong>Fotos, Vídeos, Armazenamento, Documentos e Abertura de Arquivos Externos:</strong> Utilizados para importar mídias da galeria para suas notas, salvar relatórios em PDF, gerar arquivos temporários em cache para compartilhamento, importar pacotes portáteis de lote (<code>.nmrm</code>) via seletor de arquivos ou abertura direta a partir de aplicativos externos (WhatsApp, e-mail, Telegram ou outros mensageiros) e gerar ou restaurar arquivos locais de cópia de segurança.</li>
+        <li><strong>Área de Transferência (Clipboard):</strong> Acessada exclusivamente sob ação direta sua ao copiar um código de compartilhamento de lote ou ao abrir a tela de <em>Importar Lote</em> para detectar localmente códigos válidos (<code>NMRM1:...</code>), sem envio ou monitoramento em segundo plano.</li>
       </ul>
     </section>
 
     <section>
-      <h2>4. Compartilhamento Voluntário de Dados (QR Code, Hash, Pacotes .nmrm e Relatórios)</h2>
+      <h2>4. Compartilhamento Voluntário de Dados (QR Code, Hash NMRM1, Pacotes .nmrm e Relatórios)</h2>
       <p>
         O aplicativo não vende, aluga nem compartilha suas informações com terceiros, corretores de dados ou plataformas de publicidade. O compartilhamento ocorre apenas por iniciativa explícita sua nos seguintes casos:
       </p>
       <ul>
         <li><strong>Compartilhar via QR Code (Dispositivo a Dispositivo):</strong> Gera um QR Code offline contendo os dados textuais de um registro específico (Lote, Animal, Pecuarista, Fornecedor ou Operação) para leitura direta pela câmera de outro smartphone com o <strong>NM Ranching Manager</strong> instalado, ou permite exportar a imagem do código pelo menu de compartilhamento do sistema operacional.</li>
-        <li><strong>Compartilhamento e Importação de Lotes (Código Hash <code>NMRM1</code> e Pacote <code>.nmrm</code>):</strong> Permite exportar um lote e seus registros vinculados (pecuarista, animais e históricos de pesagem/sanidade) para envio via WhatsApp, e-mail ou outro meio de comunicação escolhido por você. Por padrão de sigilo comercial, valores financeiros dos animais e operações financeiras são omitidos da exportação, sendo incluídos apenas se você ativar expressamente essa opção antes de gerar o pacote. Mídias pesadas (fotos, vídeos e áudios) nunca são incluídas, e o destinatário visualiza previamente todos os itens que serão incluídos ou atualizados antes de confirmar a importação.</li>
+        <li><strong>Compartilhamento e Importação de Lotes (Código Hash <code>NMRM1</code> e Pacote Portátil <code>.nmrm</code>):</strong> Permite exportar um lote e seus registros vinculados (pecuarista, animais e históricos de pesagens, vacinações, tratamentos, valorização e baixas) por meio de texto comprimido com verificação de integridade (<code>NMRM1:...</code>) ou arquivo portátil (<code>.nmrm</code>) para envio voluntário via WhatsApp, e-mail, Telegram ou qualquer outro mensageiro escolhido por você.</li>
+        <li><strong>Controles Granulares de Privacidade na Exportação e Importação de Lotes:</strong> Antes de gerar o pacote ou hash, você decide o que será compartilhado por meio de chaves específicas: dados básicos do lote, pecuarista e animais (obrigatórios), histórico de pesagens e sanidade (opcional, ativado por padrão) e valores dos animais, fornecedores e operações financeiras vinculadas (opcional e <strong>desativado por padrão</strong> para proteger o sigilo comercial em negociações com compradores ou técnicos). Arquivos binários pesados (fotos, vídeos e áudios) nunca são incluídos. Na importação, o destinatário visualiza previamente todos os itens que serão incluídos ou atualizados — podendo optar por manter o pecuarista remetente ou vincular o lote ao próprio cadastro titular e decidir se importa eventuais operações financeiras incluídas — antes de confirmar a gravação no banco local.</li>
         <li><strong>Relatórios em PDF e Cards Visuais:</strong> Ao gerar relatórios em PDF ou cards resumidos para envio em mensageiros (como o WhatsApp), o arquivo ou imagem é gerado localmente e entregue apenas ao aplicativo escolhido por você.</li>
         <li><strong>Canal Fale Conosco (Suporte):</strong> Ao utilizar a opção <em>Fale conosco</em>, o aplicativo aciona o cliente de e-mail ou aplicativo de mensagem do seu aparelho para encaminhar exclusivamente o conteúdo redigido voluntariamente por você para atendimento.</li>
       </ul>
@@ -201,7 +210,7 @@
     <section>
       <h2>7. Responsabilidade do Controlador e Conformidade com a LGPD</h2>
       <p>
-        Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD), você atua como controlador dos dados inseridos no aplicativo, inclusive no que se refere aos dados pessoais de terceiros (como pecuaristas, parceiros, compradores e fornecedores) e ao compartilhamento voluntário de registros via QR Code, código Hash, pacote <code>.nmrm</code>, cards, PDF ou backup em nuvem.
+        Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD), você atua como controlador dos dados inseridos no aplicativo, inclusive no que se refere aos dados pessoais de terceiros (como pecuaristas, parceiros, compradores e fornecedores) e ao compartilhamento voluntário de registros via QR Code, código Hash <code>NMRM1</code>, pacote <code>.nmrm</code>, cards, PDF ou backup em nuvem.
       </p>
     </section>
 

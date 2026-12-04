@@ -102,6 +102,14 @@
       color: var(--text-primary);
     }
 
+    code {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
     footer {
       margin-top: 36px;
       padding-top: 18px;
@@ -171,11 +179,11 @@
     </section>
 
     <section>
-      <h2>5. Compartilhamento de Registros e Lotes (QR Code, Hash e Pacotes .nmrm)</h2>
+      <h2>5. Compartilhamento de Registros e Lotes (QR Code, Hash NMRM1 e Pacotes .nmrm)</h2>
       <ul>
-        <li><strong>Transferência Voluntária entre Dispositivos:</strong> O aplicativo disponibiliza recursos offline para gerar e ler <strong>QR Codes</strong> (de Lotes, Animais, Pecuaristas, Fornecedores e Operações) e para exportar ou importar pacotes completos de lotes por meio de <strong>código Hash (<code>NMRM1</code>)</strong> ou <strong>arquivo portátil (<code>.nmrm</code>)</strong> encaminhados voluntariamente pelo usuário via WhatsApp, e-mail ou outros meios de comunicação.</li>
-        <li><strong>Controle de Sigilo Comercial pelo Remetente:</strong> Cabe exclusivamente ao usuário remetente definir quais informações serão incluídas antes de gerar o compartilhamento de um lote (em especial a ativação opcional de valores financeiros dos animais e operações vinculadas), assumindo integral responsabilidade pelo envio de dados comerciais a terceiros.</li>
-        <li><strong>Conferência Obrigatória pelo Receptor:</strong> Cabe ao usuário receptor revisar atentamente todos os registros exibidos na tela de pré-visualização (incluindo itens marcados para inclusão ou atualização, atribuição de titularidade do pecuarista e importação opcional de lançamentos financeiros) antes de confirmar a gravação no banco de dados local, isentando o desenvolvedor de divergências cadastrais, duplicidades ou conflitos operacionais decorrentes de trocas de registros entre usuários.</li>
+        <li><strong>Transferência Voluntária entre Dispositivos e Mensageiros:</strong> O aplicativo disponibiliza recursos offline para gerar e ler <strong>QR Codes</strong> (de Lotes, Animais, Pecuaristas, Fornecedores e Operações) e para exportar ou importar pacotes completos de lotes por meio de <strong>código Hash (<code>NMRM1</code>)</strong> ou <strong>arquivo portátil (<code>.nmrm</code>)</strong> encaminhados voluntariamente pelo usuário via WhatsApp, e-mail, Telegram ou outros aplicativos de comunicação, inclusive mediante abertura direta de arquivos <code>.nmrm</code> pelo sistema operacional.</li>
+        <li><strong>Controle de Privacidade e Sigilo Comercial pelo Remetente:</strong> Cabe exclusivamente ao usuário remetente configurar as opções de privacidade antes de gerar o compartilhamento de um lote (definindo a inclusão ou omissão do histórico de pesagens/sanidade e dos valores financeiros dos animais, fornecedores e operações vinculadas, desativados por padrão), assumindo integral responsabilidade pelo envio de informações comerciais e cadastrais a terceiros.</li>
+        <li><strong>Conferência Obrigatória e Conciliação pelo Receptor:</strong> Cabe ao usuário receptor revisar atentamente todos os registros e alterações exibidos na tela de pré-visualização (incluindo itens marcados para inclusão ou atualização, divergências entre valores atuais e novos, escolha entre manter o pecuarista remetente ou vincular o lote ao próprio cadastro titular e importação opcional de lançamentos financeiros) antes de confirmar a gravação transacional no banco de dados local, isentando o desenvolvedor de divergências cadastrais, duplicidades ou conflitos operacionais decorrentes de trocas de registros entre usuários.</li>
       </ul>
     </section>
 
