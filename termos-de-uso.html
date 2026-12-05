@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-legal-version="2026-12-v3">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Termos de Uso e Licença de Uso (EULA) do aplicativo NM Ranching Manager.">
+  <meta name="legal-version" content="2026-12-v3">
   <title>Termos de Uso e EULA — NM Ranching Manager</title>
   <style>
     :root {
@@ -135,11 +136,11 @@
   </style>
 </head>
 <body>
-  <main class="container">
+  <main class="container" data-legal-version="2026-12-v3">
     <header>
       <span class="badge">Documento Legal</span>
       <h1>Termos de Uso e Licença de Uso (EULA)</h1>
-      <p class="updated-at"><strong>Última atualização:</strong> Dezembro de 2026</p>
+      <p class="updated-at"><strong>Última atualização:</strong> Dezembro de 2026 &bull; <strong>Versão:</strong> 2026-12-v3</p>
     </header>
 
     <p class="intro">
@@ -157,8 +158,9 @@
       <h2>2. Arquitetura Offline, Perfil Local e Responsabilidade por Backups</h2>
       <ul>
         <li><strong>Autonomia e Armazenamento Local:</strong> O usuário reconhece que o <strong>NM Ranching Manager</strong> opera sob arquitetura descentralizada e <em>offline-first</em>, armazenando o perfil local do titular, os dados estruturados (SQLite) e os arquivos de mídia exclusivamente no aparelho. O encerramento ou troca de sessão nas configurações do aplicativo apenas fecha o acesso ativo, preservando os registros locais no dispositivo.</li>
-        <li><strong>Dever de Backup e Espaço em Disco:</strong> O usuário é o único responsável por realizar cópias de segurança periódicas dos seus dados (seja pela sincronização opcional com o Google Drive ou pela exportação e guarda de arquivos locais de backup), bem como por manter espaço livre suficiente no dispositivo e na sua conta Google Drive para comportar o banco de dados e os anexos multimídia (fotos, vídeos e gravações de voz).</li>
-        <li><strong>Isenção de Responsabilidade por Perda de Dados:</strong> O desenvolvedor não se responsabiliza por perdas, corrupções ou extravios de dados decorrentes de falhas técnicas do dispositivo, perda, roubo ou dano físico ao aparelho, ausência de backup, falta de espaço de armazenamento, exclusão acidental ou restauração de arquivos desatualizados promovida pelo usuário.</li>
+        <li><strong>Dever de Backup Completo e Espaço em Disco:</strong> O usuário é o único responsável por realizar cópias de segurança periódicas dos seus dados (seja pela sincronização completa com o Google Drive — que contempla o banco de dados SQLite, fotos, vídeos, gravações de voz e miniaturas — ou pela exportação e guarda de arquivos locais de backup), bem como por manter espaço livre suficiente no dispositivo e na sua conta Google Drive.</li>
+        <li><strong>Manutenção de Integridade, Limpeza de Backups Incompatíveis e Restauração:</strong> Para assegurar a consistência da restauração completa, o aplicativo realiza verificações de integridade e pode excluir automaticamente, na pasta dedicada do aplicativo no Google Drive, arquivos de backup legados incompatíveis, manifestos corrompidos ou mídias órfãs de versões anteriores. Durante a restauração, embora o software adote mecanismos de isolamento de gravações concorrentes e reversão automática (<em>rollback</em>) em caso de falha, o usuário compromete-se a aguardar a conclusão do indicador de progresso sem encerrar o aplicativo à força.</li>
+        <li><strong>Isenção de Responsabilidade por Perda de Dados:</strong> O desenvolvedor não se responsabiliza por perdas, corrupções ou extravios de dados decorrentes de falhas técnicas do dispositivo, perda, roubo ou dano físico ao aparelho, ausência de backup, falta de espaço de armazenamento, exclusão acidental, interrupção forçada durante restauração ou restauração de arquivos desatualizados promovida pelo usuário.</li>
       </ul>
     </section>
 
