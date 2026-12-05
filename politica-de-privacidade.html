@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-legal-version="2026-12-v3">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Política de Privacidade do aplicativo NM Ranching Manager.">
+  <meta name="legal-version" content="2026-12-v3">
   <title>Política de Privacidade — NM Ranching Manager</title>
   <style>
     :root {
@@ -135,11 +136,11 @@
   </style>
 </head>
 <body>
-  <main class="container">
+  <main class="container" data-legal-version="2026-12-v3">
     <header>
       <span class="badge">Documento Legal</span>
       <h1>Política de Privacidade — NM Ranching Manager</h1>
-      <p class="updated-at"><strong>Última atualização:</strong> Dezembro de 2026</p>
+      <p class="updated-at"><strong>Última atualização:</strong> Dezembro de 2026 &bull; <strong>Versão:</strong> 2026-12-v3</p>
     </header>
 
     <p class="intro">
@@ -175,6 +176,7 @@
         <li><strong>Câmera:</strong> Utilizada exclusivamente sob sua ação direta para capturar fotos e vídeos na seção <em>Notas e Registros</em> ou para realizar a leitura ótica na funcionalidade <em>Leitor de QR Code</em>. Nenhuma imagem é capturada em segundo plano ou enviada a servidores externos.</li>
         <li><strong>Microfone:</strong> Utilizado exclusivamente quando você inicia uma gravação de áudio dentro de uma anotação em <em>Notas e Registros</em>. Os arquivos de voz permanecem salvos apenas no armazenamento privado do aplicativo no seu dispositivo.</li>
         <li><strong>Fotos, Vídeos, Armazenamento, Documentos e Abertura de Arquivos Externos:</strong> Utilizados para importar mídias da galeria para suas notas, salvar relatórios em PDF, gerar arquivos temporários em cache para compartilhamento, importar pacotes portáteis de lote (<code>.nmrm</code>) via seletor de arquivos ou abertura direta a partir de aplicativos externos (WhatsApp, e-mail, Telegram ou outros mensageiros) e gerar ou restaurar arquivos locais de cópia de segurança.</li>
+        <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>):</strong> Utilizadas exclusivamente quando você autoriza e executa a cópia de segurança ou restauração no Google Drive, exibindo na área de notificações do sistema um ícone e barra de progresso local do andamento da operação. O aplicativo não envia alertas promocionais, não utiliza servidores de notificações <em>push</em> e nunca exibe tokens de autenticação, credenciais ou dados pessoais do rebanho na área de notificações.</li>
         <li><strong>Área de Transferência (Clipboard):</strong> Acessada exclusivamente sob ação direta sua ao copiar um código de compartilhamento de lote ou ao abrir a tela de <em>Importar Lote</em> para detectar localmente códigos válidos (<code>NMRM1:...</code>), sem envio ou monitoramento em segundo plano.</li>
       </ul>
     </section>
@@ -194,9 +196,12 @@
     </section>
 
     <section>
-      <h2>5. Backup Opcional no Google Drive e Cópia Local</h2>
+      <h2>5. Backup Completo Opcional no Google Drive e Cópia Local</h2>
       <p>
-        Caso você opte por vincular sua Conta Google para realizar cópias de segurança, o aplicativo exportará o arquivo do banco de dados SQLite e as mídias vinculadas às suas anotações diretamente para o seu próprio <strong>Google Drive</strong> (utilizando comunicação criptografada em trânsito via APIs oficiais do Google). Você também pode exportar e restaurar arquivos locais de backup diretamente no aparelho. O desenvolvedor não possui acesso aos seus arquivos de backup nem às credenciais da sua conta.
+        Caso você opte por vincular sua Conta Google para realizar cópias de segurança (manuais ou automáticas), o aplicativo exportará diretamente para uma pasta dedicada no seu próprio <strong>Google Drive</strong> (utilizando comunicação criptografada em trânsito via APIs oficiais do Google) o arquivo consolidado do banco de dados SQLite, todas as mídias vinculadas às suas anotações (fotos, vídeos, gravações de voz e miniaturas) e um arquivo de controle (<code>manifest.json</code> contendo metadados, tamanhos e <em>checksums</em> locais para evitar o reenvio desnecessário de arquivos inalterados).
+      </p>
+      <p>
+        Para manter a consistência e a segurança do pacote de backup, o aplicativo remove automaticamente na pasta dedicada do Drive eventuais arquivos de backup incompatíveis ou mídias órfãs não referenciadas. Durante a restauração, o software valida a integridade dos dados, baixa os arquivos e remapeia automaticamente os caminhos locais das mídias para o diretório interno do dispositivo. Você também pode exportar e restaurar arquivos locais de backup diretamente no aparelho. O desenvolvedor não possui acesso aos seus arquivos de backup nem às credenciais da sua conta.
       </p>
     </section>
 
