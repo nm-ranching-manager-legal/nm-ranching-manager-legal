@@ -1,241 +1,235 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-legal-version="2026-12-v3">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Política de Privacidade do aplicativo NM Ranching Manager.">
-  <meta name="legal-version" content="2026-12-v3">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Política de Privacidade — NM Ranching Manager</title>
+  <meta name="description" content="Política de Privacidade do aplicativo NM Ranching Manager — Arquitetura Offline-First e conformidade com a LGPD." />
   <style>
     :root {
-      --bg-page: #f6f8f7;
-      --bg-card: #ffffff;
-      --text-primary: #1f2924;
-      --text-secondary: #4b5952;
-      --accent: #2e6f40;
-      --accent-soft: #eaf3ec;
-      --border: #dce4df;
+      --bg: #f8faf9;
+      --surface: #ffffff;
+      --text: #1c2420;
+      --muted: #526159;
+      --primary: #1b5e3a;
+      --primary-soft: #e8f3ed;
+      --border: #dce5df;
+      --warn-bg: #fff8eb;
+      --warn-border: #f0c36d;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101613;
+        --surface: #17201b;
+        --text: #e6ede9;
+        --muted: #9fb0a7;
+        --primary: #4caf7a;
+        --primary-soft: #1d2e25;
+        --border: #28362e;
+        --warn-bg: #292214;
+        --warn-border: #6e5320;
+      }
     }
-
+    * { box-sizing: border-box; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
-      background-color: var(--bg-page);
-      color: var(--text-primary);
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
       line-height: 1.65;
       padding: 24px 16px;
     }
-
-    .container {
-      max-width: 820px;
+    main {
+      max-width: 860px;
       margin: 0 auto;
-      background-color: var(--bg-card);
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 40px 36px;
-      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+      padding: 36px 32px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
     }
-
     header {
       border-bottom: 2px solid var(--border);
       padding-bottom: 20px;
       margin-bottom: 28px;
     }
-
     .badge {
       display: inline-block;
-      background-color: var(--accent-soft);
-      color: var(--accent);
-      font-size: 0.82rem;
+      background: var(--primary-soft);
+      color: var(--primary);
       font-weight: 600;
+      font-size: 0.82rem;
       padding: 4px 10px;
       border-radius: 6px;
       margin-bottom: 10px;
-      letter-spacing: 0.02em;
     }
-
     h1 {
+      margin: 0 0 8px 0;
       font-size: 1.85rem;
-      color: var(--text-primary);
+      color: var(--primary);
       line-height: 1.25;
-      margin-bottom: 8px;
     }
-
-    .updated-at {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0;
     }
-
-    .intro {
-      margin-bottom: 24px;
-      font-size: 1.02rem;
-    }
-
-    section {
-      margin-bottom: 26px;
-    }
-
     h2 {
       font-size: 1.22rem;
-      color: var(--accent);
+      color: var(--primary);
+      margin-top: 28px;
       margin-bottom: 10px;
-      padding-top: 4px;
+      border-left: 4px solid var(--primary);
+      padding-left: 10px;
     }
-
-    p {
-      margin-bottom: 12px;
+    p, li {
+      font-size: 0.98rem;
     }
-
     ul {
-      margin: 8px 0 14px 22px;
+      padding-left: 22px;
     }
-
     li {
       margin-bottom: 8px;
     }
-
-    strong {
-      color: var(--text-primary);
+    .callout {
+      background: var(--primary-soft);
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin: 18px 0;
     }
-
-    code {
-      background-color: var(--accent-soft);
-      color: var(--accent);
-      padding: 1px 5px;
-      border-radius: 4px;
-      font-size: 0.9em;
+    .warn {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin: 18px 0;
     }
-
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+    }
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+    }
     footer {
       margin-top: 36px;
       padding-top: 18px;
       border-top: 1px solid var(--border);
       font-size: 0.88rem;
-      color: var(--text-secondary);
-      text-align: center;
+      color: var(--muted);
     }
-
     @media (max-width: 600px) {
-      .container {
-        padding: 24px 20px;
-      }
-
-      h1 {
-        font-size: 1.5rem;
-      }
-
-      h2 {
-        font-size: 1.12rem;
-      }
+      main { padding: 24px 18px; }
+      h1 { font-size: 1.5rem; }
     }
   </style>
 </head>
 <body>
-  <main class="container" data-legal-version="2026-12-v3">
+  <main>
     <header>
-      <span class="badge">Documento Legal</span>
+      <span class="badge">LGPD • Google Play &amp; App Store Compliance</span>
       <h1>Política de Privacidade — NM Ranching Manager</h1>
-      <p class="updated-at"><strong>Última atualização:</strong> Dezembro de 2026 &bull; <strong>Versão:</strong> 2026-12-v3</p>
+      <p class="meta">
+        <strong>Última atualização:</strong> 11 de dezembro de 2026 &nbsp;|&nbsp;
+        <strong>Controlador:</strong> Marcelo Nunes Marques &nbsp;|&nbsp;
+        <strong>Contato:</strong> <a href="mailto:suporte@nmranchingmanager.com.br">suporte@nmranchingmanager.com.br</a>
+      </p>
     </header>
 
-    <p class="intro">
-      O <strong>NM Ranching Manager</strong> foi desenvolvido sob uma arquitetura <strong>offline-first</strong> (funcionamento prioritariamente local), com o compromisso de respeitar a privacidade, o sigilo comercial e a autonomia do produtor rural sobre suas informações. Esta Política de Privacidade explica como os dados e as permissões do dispositivo são tratados durante o uso do aplicativo.
-    </p>
+    <div class="callout">
+      <strong>Princípio Fundamental (Arquitetura Offline-First):</strong> O <strong>NM Ranching Manager</strong> foi projetado para operar prioritariamente sem conexão com a internet. Todos os dados da sua propriedade, rebanho, manejo, finanças, notas e mídias são armazenados localmente no banco de dados SQLite e no sistema de arquivos do seu próprio dispositivo. Nós não mantemos servidores centrais com cópias do seu rebanho.
+    </div>
 
-    <section>
-      <h2>1. Armazenamento Local, Perfil de Acesso e Ausência de Servidores Próprios</h2>
-      <p>
-        O aplicativo não mantém servidores próprios para coleta, armazenamento ou processamento remoto dos dados da sua propriedade. Todos os registros operacionais, financeiros, sanitários, reprodutivos e cadastrais — bem como o perfil local de acesso do usuário titular — são gravados exclusivamente no banco de dados local (<strong>SQLite</strong>) e no armazenamento interno do seu próprio smartphone. O encerramento ou troca de sessão nas configurações do aplicativo apenas fecha o acesso ativo, mantendo intactos os dados armazenados localmente no dispositivo.
-      </p>
-    </section>
+    <h2>1. Dados Armazenados Localmente no Dispositivo</h2>
+    <p>Para execução das funcionalidades pecuárias e gerenciais, o aplicativo armazena exclusivamente no seu aparelho:</p>
+    <ul>
+      <li><strong>Dados Operacionais e Zootécnicos:</strong> identificação/brincos de animais, lotes, raças, datas de nascimento, pesagens, histórico sanitário, tratamentos e períodos de carência, registros reprodutivos, lançamentos financeiros, notas e configurações da propriedade.</li>
+      <li><strong>Mídias e Anexos:</strong> fotografias de animais, documentos e notas anexadas pelo usuário, incluindo coordenadas geográficas (metadados de localização) apenas quando o usuário registra mídias geolocalizadas.</li>
+      <li><strong>Identificador Técnico do Dispositivo:</strong> um identificador aleatório gerado localmente (<code>deviceId</code>) e o modelo do aparelho, usados exclusivamente para controle de sincronização e prevenção de conflitos entre dispositivos nos backups.</li>
+      <li><strong>Credenciais Locais e Licença:</strong> PIN de acesso local, chaves de integridade e estado de licenciamento/assinatura armazenados de forma criptografada no armazenamento seguro do sistema operacional (<em>SecureStore / Keychain / Keystore</em>).</li>
+    </ul>
 
-    <section>
-      <h2>2. Dados Inseridos e Processados Localmente pelo Usuário</h2>
-      <p>
-        Para o funcionamento da gestão agropecuária, o aplicativo armazena e processa localmente as informações inseridas por você, incluindo:
-      </p>
-      <ul>
-        <li><strong>Dados de manejo, loteamento e ciclo produtivo:</strong> Lotes (incluindo área opcional de pasto em hectares para cálculo local de taxa de lotação em cabeças/ha e UA/ha), cadastro individual ou em massa de animais (incluindo registros com data de nascimento ou sexo não informados), pesagens, eventos sanitários, reprodutivos, movimentações ou apartações entre lotes e registros de baixa/saída (venda, morte ou consumo).</li>
-        <li><strong>Dados financeiros, patrimoniais e simulações:</strong> Receitas, despesas, rateios individuais por cabeça ou lote, histórico de valorização do rebanho e cenários projetados no <em>Simulador de Viabilidade Pecuária</em>, todos calculados integralmente no dispositivo.</li>
-        <li><strong>Dados cadastrais do titular e de terceiros:</strong> Informações do próprio produtor titular, pecuaristas, parceiros, compradores e fornecedores (como nome, razão social, CPF/CNPJ e dados de contato) cadastrados por você para controle operacional.</li>
-        <li><strong>Notas, Assuntos, Tags e Registros Multimídia:</strong> Anotações de texto organizadas por tipos de assuntos e marcadores (<em>#tags</em>), links externos, fotografias, vídeos e gravações de voz criados ou anexados por você dentro do aplicativo.</li>
-      </ul>
-    </section>
+    <h2>2. Backups Opcionais: Google Drive e Arquivo Portátil (.zip)</h2>
+    <ul>
+      <li><strong>Google Drive (Opcional):</strong> Caso você opte por vincular sua conta Google, o aplicativo solicita exclusivamente o escopo restrito <code>https://www.googleapis.com/auth/drive.file</code>. Essa permissão autoriza o aplicativo a criar, ler e gerenciar <strong>apenas</strong> a pasta e os arquivos de backup gerados pelo próprio NM Ranching Manager na sua conta pessoal do Google Drive, sem acesso a nenhum outro arquivo ou pasta sua.</li>
+      <li><strong>Backup Portátil Local (.zip):</strong> Você pode exportar cópias locais dos seus dados (com ou sem mídias) em formato <code>.zip</code> para guardá-las em seu aparelho, computador ou compartilhá-las por canais de sua escolha. Uma vez exportado para fora do aplicativo, a proteção desse arquivo passa a ser responsabilidade do usuário.</li>
+    </ul>
 
-    <section>
-      <h2>3. Permissões do Dispositivo e Recursos Acessados</h2>
-      <p>
-        O <strong>NM Ranching Manager</strong> solicita permissões e recursos do sistema operacional apenas no momento em que você aciona funcionalidades específicas:
-      </p>
-      <ul>
-        <li><strong>Câmera:</strong> Utilizada exclusivamente sob sua ação direta para capturar fotos e vídeos na seção <em>Notas e Registros</em> ou para realizar a leitura ótica na funcionalidade <em>Leitor de QR Code</em>. Nenhuma imagem é capturada em segundo plano ou enviada a servidores externos.</li>
-        <li><strong>Microfone:</strong> Utilizado exclusivamente quando você inicia uma gravação de áudio dentro de uma anotação em <em>Notas e Registros</em>. Os arquivos de voz permanecem salvos apenas no armazenamento privado do aplicativo no seu dispositivo.</li>
-        <li><strong>Fotos, Vídeos, Armazenamento, Documentos e Abertura de Arquivos Externos:</strong> Utilizados para importar mídias da galeria para suas notas, salvar relatórios em PDF, gerar arquivos temporários em cache para compartilhamento, importar pacotes portáteis de lote (<code>.nmrm</code>) via seletor de arquivos ou abertura direta a partir de aplicativos externos (WhatsApp, e-mail, Telegram ou outros mensageiros) e gerar ou restaurar arquivos locais de cópia de segurança.</li>
-        <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>):</strong> Utilizadas exclusivamente quando você autoriza e executa a cópia de segurança ou restauração no Google Drive, exibindo na área de notificações do sistema um ícone e barra de progresso local do andamento da operação. O aplicativo não envia alertas promocionais, não utiliza servidores de notificações <em>push</em> e nunca exibe tokens de autenticação, credenciais ou dados pessoais do rebanho na área de notificações.</li>
-        <li><strong>Área de Transferência (Clipboard):</strong> Acessada exclusivamente sob ação direta sua ao copiar um código de compartilhamento de lote ou ao abrir a tela de <em>Importar Lote</em> para detectar localmente códigos válidos (<code>NMRM1:...</code>), sem envio ou monitoramento em segundo plano.</li>
-      </ul>
-    </section>
+    <h2>3. Diagnóstico Técnico, Telemetria de Falhas e Fale Conosco</h2>
+    <p>Para garantir estabilidade e corrigir falhas técnicas em produção, o aplicativo adota práticas estritas de minimização e sanitização de dados:</p>
+    <ul>
+      <li><strong>Relatórios Anônimos de Falhas (Crash Reporting):</strong> O aplicativo pode coletar registros técnicos automatizados de travamentos e exceções críticas (tipo de erro, pilha técnica resumida, versão do aplicativo e sistema operacional). Antes de qualquer transmissão, filtros automáticos removem caminhos de usuário, endereços de e-mail, tokens e qualquer dado de negócio (brincos, nomes de fazendas, notas ou valores financeiros). Você pode desativar essa telemetria a qualquer momento em <em>Configurações &gt; Privacidade e Dados (LGPD)</em>.</li>
+      <li><strong>Fale Conosco e Diagnóstico Auditável:</strong> Ao enviar uma solicitação de suporte pelo aplicativo, você pode anexar imagens da galeria ou câmera e optar por incluir um resumo técnico anônimo (versão do app, modelo do aparelho, versão do banco, contadores numéricos agregados de registros e últimos erros locais). O conteúdo técnico completo pode ser visualizado e auditado por você antes do envio.</li>
+    </ul>
 
-    <section>
-      <h2>4. Compartilhamento Voluntário de Dados (QR Code, Hash NMRM1, Pacotes .nmrm e Relatórios)</h2>
-      <p>
-        O aplicativo não vende, aluga nem compartilha suas informações com terceiros, corretores de dados ou plataformas de publicidade. O compartilhamento ocorre apenas por iniciativa explícita sua nos seguintes casos:
-      </p>
-      <ul>
-        <li><strong>Compartilhar via QR Code (Dispositivo a Dispositivo):</strong> Gera um QR Code offline contendo os dados textuais de um registro específico (Lote, Animal, Pecuarista, Fornecedor ou Operação) para leitura direta pela câmera de outro smartphone com o <strong>NM Ranching Manager</strong> instalado, ou permite exportar a imagem do código pelo menu de compartilhamento do sistema operacional.</li>
-        <li><strong>Compartilhamento e Importação de Lotes (Código Hash <code>NMRM1</code> e Pacote Portátil <code>.nmrm</code>):</strong> Permite exportar um lote e seus registros vinculados (pecuarista, animais e históricos de pesagens, vacinações, tratamentos, valorização e baixas) por meio de texto comprimido com verificação de integridade (<code>NMRM1:...</code>) ou arquivo portátil (<code>.nmrm</code>) para envio voluntário via WhatsApp, e-mail, Telegram ou qualquer outro mensageiro escolhido por você.</li>
-        <li><strong>Controles Granulares de Privacidade na Exportação e Importação de Lotes:</strong> Antes de gerar o pacote ou hash, você decide o que será compartilhado por meio de chaves específicas: dados básicos do lote, pecuarista e animais (obrigatórios), histórico de pesagens e sanidade (opcional, ativado por padrão) e valores dos animais, fornecedores e operações financeiras vinculadas (opcional e <strong>desativado por padrão</strong> para proteger o sigilo comercial em negociações com compradores ou técnicos). Arquivos binários pesados (fotos, vídeos e áudios) nunca são incluídos. Na importação, o destinatário visualiza previamente todos os itens que serão incluídos ou atualizados — podendo optar por manter o pecuarista remetente ou vincular o lote ao próprio cadastro titular e decidir se importa eventuais operações financeiras incluídas — antes de confirmar a gravação no banco local.</li>
-        <li><strong>Relatórios em PDF e Cards Visuais:</strong> Ao gerar relatórios em PDF ou cards resumidos para envio em mensageiros (como o WhatsApp), o arquivo ou imagem é gerado localmente e entregue apenas ao aplicativo escolhido por você.</li>
-        <li><strong>Canal Fale Conosco (Suporte):</strong> Ao utilizar a opção <em>Fale conosco</em>, o aplicativo aciona o cliente de e-mail ou aplicativo de mensagem do seu aparelho para encaminhar exclusivamente o conteúdo redigido voluntariamente por você para atendimento.</li>
-      </ul>
-    </section>
+    <h2>4. Permissões do Dispositivo Utilizadas</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Permissão</th>
+          <th>Finalidade Exclusiva</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Câmera e Galeria / Arquivos</strong></td>
+          <td>Capturar ou selecionar fotos de animais, notas e anexos de suporte, bem como importar planilhas (CSV/Excel) e backups locais (<code>.zip</code>).</td>
+        </tr>
+        <tr>
+          <td><strong>Localização (Opcional)</strong></td>
+          <td>Registrar coordenadas geográficas em mídias quando acionado pelo usuário no manejo de campo.</td>
+        </tr>
+        <tr>
+          <td><strong>Biometria (Face ID / Impressão Digital)</strong></td>
+          <td>Desbloqueio rápido e local do aplicativo. Os dados biométricos são processados exclusivamente pelo sistema operacional e nunca são acessados ou armazenados pelo app.</td>
+        </tr>
+        <tr>
+          <td><strong>Notificações Locais (Offline)</strong></td>
+          <td>Agendar alertas diretamente no aparelho para vencimentos sanitários, fim de período de carência e previsões reprodutivas, sem uso de servidores externos de push.</td>
+        </tr>
+        <tr>
+          <td><strong>Acesso à Rede / Internet</strong></td>
+          <td>Utilizado apenas para backup opcional no Google Drive, atualização de cotações de moedas, validação de licença nas lojas (Apple/Google) e envio opcional de relatórios de falha.</td>
+        </tr>
+      </tbody>
+    </table>
 
-    <section>
-      <h2>5. Backup Completo Opcional no Google Drive e Cópia Local</h2>
-      <p>
-        Caso você opte por vincular sua Conta Google para realizar cópias de segurança (manuais ou automáticas), o aplicativo exportará diretamente para uma pasta dedicada no seu próprio <strong>Google Drive</strong> (utilizando comunicação criptografada em trânsito via APIs oficiais do Google) o arquivo consolidado do banco de dados SQLite, todas as mídias vinculadas às suas anotações (fotos, vídeos, gravações de voz e miniaturas) e um arquivo de controle (<code>manifest.json</code> contendo metadados, tamanhos e <em>checksums</em> locais para evitar o reenvio desnecessário de arquivos inalterados).
-      </p>
-      <p>
-        Para manter a consistência e a segurança do pacote de backup, o aplicativo remove automaticamente na pasta dedicada do Drive eventuais arquivos de backup incompatíveis ou mídias órfãs não referenciadas. Durante a restauração, o software valida a integridade dos dados, baixa os arquivos e remapeia automaticamente os caminhos locais das mídias para o diretório interno do dispositivo. Você também pode exportar e restaurar arquivos locais de backup diretamente no aparelho. O desenvolvedor não possui acesso aos seus arquivos de backup nem às credenciais da sua conta.
-      </p>
-    </section>
+    <h2>5. Compras, Licenciamento e Serviços de Terceiros</h2>
+    <p>Para processar aquisições, assinaturas e restauração de compras nas lojas oficiais (Google Play Store e Apple App Store), o aplicativo interage com os serviços nativos de faturamento das respectivas lojas, mantendo um cache criptografado local que permite o funcionamento offline por período de carência de até 30 dias sem necessidade de conexão contínua.</p>
+    <p><strong>Nós não vendemos, alugamos ou compartilhamos seus dados pessoais ou dados do seu rebanho com corretores de dados, redes de anúncios ou terceiros para fins de marketing.</strong></p>
 
-    <section>
-      <h2>6. Compras no Aplicativo e Assinaturas</h2>
-      <p>
-        Eventuais assinaturas ou recursos pagos são processados integralmente pelas plataformas oficiais (<strong>Google Play Billing</strong> ou <strong>Apple App Store</strong>). O aplicativo não coleta, processa ou armazena números de cartão de crédito ou dados bancários.
-      </p>
-    </section>
+    <h2>6. Seus Direitos (LGPD) e Exclusão Total de Dados</h2>
+    <p>Em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e com as políticas da Google Play e App Store, você possui controle integral sobre suas informações e pode exercer seus direitos diretamente dentro do aplicativo em <strong>Configurações &gt; Privacidade e Dados (LGPD)</strong>:</p>
+    <ul>
+      <li><strong>Desconectar Conta Google:</strong> revoga o token de acesso OAuth e interrompe backups na nuvem mantendo seus dados locais.</li>
+      <li><strong>Apagar Backups na Nuvem:</strong> exclui os arquivos de backup criados pelo aplicativo no seu Google Drive.</li>
+      <li><strong>Exclusão Total de Dados ("Apagar Tudo e Redefinir Aplicativo"):</strong> remove permanentemente todos os registros do banco SQLite, mídias locais, credenciais criptografadas e, quando conectado, os backups vinculados no Google Drive. Caso esteja sem internet no momento da exclusão local, você também pode revogar o acesso do aplicativo diretamente nas permissões de segurança da sua Conta Google.</li>
+    </ul>
 
-    <section>
-      <h2>7. Responsabilidade do Controlador e Conformidade com a LGPD</h2>
-      <p>
-        Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD), você atua como controlador dos dados inseridos no aplicativo, inclusive no que se refere aos dados pessoais de terceiros (como pecuaristas, parceiros, compradores e fornecedores) e ao compartilhamento voluntário de registros via QR Code, código Hash <code>NMRM1</code>, pacote <code>.nmrm</code>, cards, PDF ou backup em nuvem.
-      </p>
-    </section>
+    <div class="warn">
+      <strong>Encarregado pelo Tratamento de Dados (DPO):</strong> Para dúvidas, solicitações de suporte ou exercício de direitos previstos na LGPD, entre em contato com <strong>Marcelo Nunes Marques</strong> pelo e-mail <a href="mailto:suporte@nmranchingmanager.com.br">suporte@nmranchingmanager.com.br</a>.
+    </div>
 
-    <section>
-      <h2>8. Exclusão de Dados e Revogação de Acesso</h2>
-      <ul>
-        <li><strong>Exclusão local:</strong> Você pode editar ou excluir qualquer registro, nota ou arquivo de mídia a qualquer momento dentro do aplicativo, o que remove permanentemente o item e seus arquivos físicos do armazenamento do aparelho. A desinstalação do aplicativo apaga toda a base local.</li>
-        <li><strong>Revogação do Google Drive:</strong> Você pode desconectar o backup na tela de <em>Ajustes</em> do aplicativo ou revogar a permissão de acesso do <strong>NM Ranching Manager</strong> a qualquer momento nas configurações de segurança da sua Conta Google.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>9. Alterações nesta Política e Contato</h2>
-      <p>
-        Esta Política de Privacidade pode ser atualizada periodicamente para refletir melhorias funcionais ou exigências legais, mantendo-se sempre disponível neste endereço. Em caso de dúvidas sobre privacidade ou proteção de dados, entre em contato pelo canal <em>Fale conosco</em> no aplicativo ou pelo e-mail de suporte informado na página do aplicativo na loja.
-      </p>
-    </section>
+    <h2>7. Alterações nesta Política</h2>
+    <p>Esta Política de Privacidade pode ser atualizada periodicamente para refletir evoluções técnicas ou regulatórias. A data da última revisão estará sempre indicada no topo desta página.</p>
 
     <footer>
-      <p>&copy; 2026 NM Ranching Manager. Todos os direitos reservados.</p>
+      <p>NM Ranching Manager • <a href="https://nmranchingmanager.com.br">nmranchingmanager.com.br</a> • <a href="terms-of-use.html">Termos de Uso (EULA)</a></p>
     </footer>
   </main>
 </body>
