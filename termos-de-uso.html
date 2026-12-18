@@ -3,183 +3,194 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Termos de Uso (EULA) — NM Ranching Manager</title>
-  <meta name="description" content="Termos de Uso e Contrato de Licença de Usuário Final (EULA) do aplicativo NM Ranching Manager." />
+  <title>Termos de Uso — NM Ranching Manager</title>
   <style>
     :root {
-      --bg: #f8faf9;
+      --primary: #1f5134;
+      --primary-light: #e9f2ec;
+      --bg: #f4f7f5;
       --surface: #ffffff;
-      --text: #1c2420;
-      --muted: #526159;
-      --primary: #1b5e3a;
-      --primary-soft: #e8f3ed;
+      --text: #1c241f;
+      --muted: #526158;
       --border: #dce5df;
-      --warn-bg: #fff8eb;
-      --warn-border: #f0c36d;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #101613;
-        --surface: #17201b;
-        --text: #e6ede9;
-        --muted: #9fb0a7;
-        --primary: #4caf7a;
-        --primary-soft: #1d2e25;
-        --border: #28362e;
-        --warn-bg: #292214;
-        --warn-border: #6e5320;
-      }
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.65;
-      padding: 24px 16px;
+    }
+    header {
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 2.5rem 1.25rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.75rem;
+      font-weight: 700;
+    }
+    header p {
+      margin: 0;
+      font-size: 0.95rem;
+      opacity: 0.9;
     }
     main {
       max-width: 860px;
-      margin: 0 auto;
+      margin: -1.25rem auto 2.5rem;
       background: var(--surface);
-      border: 1px solid var(--border);
+      padding: 2rem 1.75rem;
       border-radius: 12px;
-      padding: 36px 32px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
-    }
-    header {
-      border-bottom: 2px solid var(--border);
-      padding-bottom: 20px;
-      margin-bottom: 28px;
-    }
-    .badge {
-      display: inline-block;
-      background: var(--primary-soft);
-      color: var(--primary);
-      font-weight: 600;
-      font-size: 0.82rem;
-      padding: 4px 10px;
-      border-radius: 6px;
-      margin-bottom: 10px;
-    }
-    h1 {
-      margin: 0 0 8px 0;
-      font-size: 1.85rem;
-      color: var(--primary);
-      line-height: 1.25;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
     }
     .meta {
-      font-size: 0.9rem;
-      color: var(--muted);
-      margin: 0;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      margin-bottom: 1.75rem;
+      border-left: 4px solid var(--primary);
     }
     h2 {
-      font-size: 1.22rem;
       color: var(--primary);
-      margin-top: 28px;
-      margin-bottom: 10px;
-      border-left: 4px solid var(--primary);
-      padding-left: 10px;
+      font-size: 1.2rem;
+      margin-top: 2rem;
+      margin-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
     }
     p, li {
       font-size: 0.98rem;
+      color: var(--text);
     }
     ul {
-      padding-left: 22px;
+      padding-left: 1.35rem;
     }
     li {
-      margin-bottom: 8px;
-    }
-    .warn {
-      background: var(--warn-bg);
-      border-left: 4px solid var(--warn-border);
-      padding: 14px 16px;
-      border-radius: 6px;
-      margin: 18px 0;
+      margin-bottom: 0.45rem;
     }
     .callout {
-      background: var(--primary-soft);
+      background: var(--primary-light);
       border-left: 4px solid var(--primary);
-      padding: 14px 16px;
+      padding: 0.85rem 1rem;
       border-radius: 6px;
-      margin: 18px 0;
+      font-size: 0.95rem;
+      margin: 1rem 0;
     }
-    a {
-      color: var(--primary);
-      text-decoration: underline;
+    code {
+      background: #eef2ef;
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      font-size: 0.9em;
     }
     footer {
-      margin-top: 36px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
-      font-size: 0.88rem;
+      text-align: center;
       color: var(--muted);
+      font-size: 0.88rem;
+      padding: 0 1rem 2.5rem;
     }
     @media (max-width: 600px) {
-      main { padding: 24px 18px; }
-      h1 { font-size: 1.5rem; }
+      main {
+        margin: 0.75rem;
+        padding: 1.35rem 1.15rem;
+      }
+      header h1 { font-size: 1.45rem; }
     }
   </style>
 </head>
 <body>
+  <header>
+    <h1>Termos de Uso</h1>
+    <p>NM Ranching Manager</p>
+  </header>
+
   <main>
-    <header>
-      <span class="badge">Contrato de Licença de Usuário Final (EULA)</span>
-      <h1>Termos de Uso — NM Ranching Manager</h1>
-      <p class="meta">
-        <strong>Última atualização:</strong> 11 de dezembro de 2026 &nbsp;|&nbsp;
-        <strong>Titular:</strong> Marcelo Nunes Marques &nbsp;|&nbsp;
-        <strong>Suporte:</strong> <a href="mailto:suporte@nmranchingmanager.com.br">suporte@nmranchingmanager.com.br</a>
-      </p>
-    </header>
-
-    <p>Ao instalar, acessar ou utilizar o aplicativo <strong>NM Ranching Manager</strong> (disponível para Android, iOS e Web), você concorda integralmente com estes Termos de Uso e com a nossa <a href="privacy-policy.html">Política de Privacidade</a>.</p>
-
-    <h2>1. Objeto e Concessão de Licença</h2>
-    <p><strong>Marcelo Nunes Marques</strong> concede a você uma licença pessoal, não exclusiva, intransferível e revogável para utilizar o software <strong>NM Ranching Manager</strong> na gestão operacional, zootécnica e financeira de propriedades rurais, em conformidade com as regras da Google Play Store e da Apple App Store.</p>
-
-    <h2>2. Arquitetura Offline-First, Backups e Uso em Múltiplos Dispositivos</h2>
-    <ul>
-      <li><strong>Guarda Local dos Dados:</strong> O aplicativo opera prioritariamente offline, armazenando os registros no dispositivo do usuário. A realização periódica de cópias de segurança é responsabilidade do usuário.</li>
-      <li><strong>Google Drive e Backup Portátil (.zip):</strong> O usuário pode utilizar a integração opcional com sua própria conta Google Drive ou exportar pacotes locais em formato <code>.zip</code>. Ao exportar e compartilhar arquivos <code>.zip</code> por meios externos (como aplicativos de mensagens ou e-mail), o usuário assume integral responsabilidade pela confidencialidade e guarda desses arquivos.</li>
-      <li><strong>Sincronização entre Múltiplos Aparelhos:</strong> O NM Ranching Manager não realiza sincronização simultânea em tempo real em nuvem. Caso o usuário utilize a mesma conta Google Drive em mais de um dispositivo, deverá observar os alertas de divergência do aplicativo antes de restaurar ou sobrescrever backups, evitando perda acidental de alterações recentes.</li>
-    </ul>
-
-    <h2>3. Isenção de Responsabilidade Técnica, Sanitária e Fiscal</h2>
-    <div class="warn">
-      <strong>Aviso Importante de Apoio à Decisão:</strong> O NM Ranching Manager é uma ferramenta auxiliar de registro e organização gerencial. As informações, cálculos e alertas gerados pelo aplicativo <strong>não substituem</strong> a orientação profissional de médicos-veterinários, zootecnistas, agrônomos ou contadores.
+    <div class="meta">
+      <strong>Última atualização:</strong> 17 de dezembro de 2026 &nbsp;|&nbsp;
+      <strong>Versão do aplicativo de referência:</strong> 0.4.0
     </div>
+
+    <p>
+      Ao instalar, acessar ou utilizar o aplicativo <strong>NM Ranching Manager</strong>, você concorda integralmente com
+      estes Termos de Uso. Caso não concorde com qualquer disposição, não utilize o aplicativo.
+    </p>
+
+    <h2>1. Objeto e Finalidade</h2>
+    <p>
+      O <strong>NM Ranching Manager</strong> é uma ferramenta de gestão pecuária offline-first destinada ao registro,
+      organização, análise financeira e emissão de relatórios sobre rebanhos, lotes, manejos sanitários, pesagens,
+      reprodução e notas operacionais.
+    </p>
+
+    <h2>2. Propriedade e Responsabilidade pelos Dados</h2>
     <ul>
-      <li><strong>Períodos de Carência e Agenda Sanitária:</strong> Os alertas de vacinação, reforços, diagnósticos reprodutivos e períodos de carência de medicamentos dependem exclusivamente dos prazos e dados inseridos pelo usuário. Antes de destinar qualquer animal ao abate, venda ou ordenha, o produtor deve conferir rigorosamente a bula oficial do medicamento utilizado e a prescrição do médico-veterinário responsável.</li>
-      <li><strong>Relatórios de Saldo e Defesa Agropecuária:</strong> O <em>Relatório de Saldo Estratificado por Sexo e Era</em> e demais relatórios em PDF servem como instrumento interno de conferência gerencial e não substituem documentos oficiais exigidos pelos órgãos de defesa agropecuária estaduais e federais (tais como GTA, declarações semestrais de rebanho ou livros fiscais/LCDPR).</li>
-      <li><strong>Importação de Planilhas e Fazenda de Demonstração:</strong> Os dados disponibilizados no modo <em>Fazenda de Demonstração</em> são inteiramente fictícios, destinados apenas à avaliação das funcionalidades, e devem ser removidos antes do lançamento do rebanho real. Na importação de planilhas (CSV/Excel), cabe ao usuário conferir a pré-visualização antes de confirmar a gravação.</li>
+      <li>Todos os dados cadastrados pertencem exclusivamente a você (ou à propriedade/empresa que você representa).</li>
+      <li>Como o aplicativo opera prioritariamente de forma <strong>offline</strong>, você é responsável por manter backups regulares (via Google Drive ou exportação portátil <code>.zip</code>) para evitar perda de informações em caso de dano, roubo, perda ou formatação do aparelho.</li>
+      <li>Os relatórios financeiros, de viabilidade pecuária e de saldo do rebanho têm caráter <strong>informativo e gerencial</strong>, baseando-se exclusivamente nos dados inseridos pelo usuário, e não substituem assessoria contábil, jurídica ou veterinária.</li>
     </ul>
 
-    <h2>4. Licenciamento, Carência Offline e Compras nas Lojas</h2>
+    <h2>3. Licenciamento, Período de Carência e Proteção dos Dados</h2>
     <ul>
-      <li><strong>Modelos de Acesso:</strong> O acesso ao aplicativo pode ocorrer mediante aquisição direta na loja, período de avaliação gratuita, licença vitalícia ou assinatura renovável, conforme ofertado na loja de aplicativos do seu dispositivo.</li>
-      <li><strong>Carência Offline de 30 Dias:</strong> Para atender às condições de conectividade no meio rural, usuários licenciados mantêm acesso pleno às funcionalidades por até <strong>30 (trinta) dias</strong> sem conexão com a internet após a última validação online. Após esse prazo sem reconexão, ou após o término de eventual período de avaliação gratuita sem contratação, o aplicativo poderá restringir a criação ou edição de novos registros até que a licença seja revalidada online ou restaurada.</li>
-      <li><strong>Garantia de Acesso aos Próprios Dados:</strong> Mesmo em caso de expiração de período de avaliação ou vencimento do prazo de carência offline, o usuário mantém permanentemente liberado o direito de <strong>consultar seus registros existentes e exportar backups completos</strong> de seus dados.</li>
-      <li><strong>Pagamentos, Cancelamentos e Restauração:</strong> Cobranças, renovações automáticas, reembolsos e restauração de compras (<em>Restaurar Compras</em>) são processados exclusivamente pela Google Play Store ou Apple App Store, sujeitos aos termos e políticas da respectiva plataforma.</li>
+      <li>O aplicativo opera sob o modelo de licença paga (<code>PAID_UPFRONT</code>) ou eventual modalidade Pro/avaliação configurada na loja de aplicativos.</li>
+      <li>Em caso de uso prolongado sem internet, aplica-se um período de <strong>carência offline de 30 dias</strong> a partir da última validação.</li>
+      <li>Para assegurar a integridade da licença, o aplicativo verifica inconsistências no relógio do dispositivo (como retrocesso de data).</li>
     </ul>
-
-    <h2>5. Propriedade Intelectual</h2>
-    <p>O código-fonte, a arquitetura de software, a interface visual, os logotipos, a marca <strong>NM Ranching Manager</strong> e os modelos de relatórios são de titularidade exclusiva de <strong>Marcelo Nunes Marques</strong>, protegidos pela legislação brasileira de direitos autorais e propriedade industrial. Todos os dados inseridos pelo usuário permanecem de propriedade exclusiva do próprio usuário.</p>
-
-    <h2>6. Limitação de Responsabilidade</h2>
-    <p>Na extensão máxima permitida pela legislação aplicável, o titular do aplicativo não se responsabiliza por perdas de dados decorrentes de defeito físico, furto, perda ou formatação do dispositivo do usuário sem backup prévio válido, falhas de serviços de terceiros (incluindo indisponibilidade do Google Drive ou das lojas de aplicativos), nem por prejuízos econômicos ou sanitários resultantes de decisões tomadas sem conferência técnica profissional.</p>
-
-    <h2>7. Disposições Gerais e Foro</h2>
-    <p>Estes Termos são regidos pelas leis da República Federativa do Brasil. Eventuais controvérsias decorrentes deste instrumento serão dirimidas no foro do domicílio do usuário consumidor, nos termos do Código de Defesa do Consumidor, ou, não sendo aplicável, no foro da comarca de Brasília/DF.</p>
-
     <div class="callout">
-      <strong>Contato e Suporte:</strong> Em caso de dúvidas sobre estes Termos de Uso, escreva para <a href="mailto:suporte@nmranchingmanager.com.br">suporte@nmranchingmanager.com.br</a>.
+      <strong>Garantia de acesso aos seus dados:</strong> caso a licença expire ou não possa ser revalidada após a
+      carência, <strong>suas consultas, relatórios e exportações continuarão sempre disponíveis</strong>. Apenas novas
+      gravações operacionais ficam temporariamente bloqueadas até a regularização ou revalidação da licença.
     </div>
 
-    <footer>
-      <p>NM Ranching Manager • <a href="https://nmranchingmanager.com.br">nmranchingmanager.com.br</a> • <a href="privacy-policy.html">Política de Privacidade</a></p>
-    </footer>
+    <h2>4. Backup e Restauração</h2>
+    <ul>
+      <li>Ao restaurar um backup (via Google Drive ou arquivo <code>.zip</code>), o aplicativo valida a compatibilidade do <em>schema</em> e a integridade <code>SHA-256</code> antes de substituir os dados locais, mantendo mecanismo de <em>rollback</em> em caso de falha.</li>
+      <li>Em cenários com múltiplos dispositivos, você é responsável por confirmar qual versão do backup deseja manter quando o aplicativo alertar sobre conflitos.</li>
+      <li>A exportação portátil em <code>.zip</code> não está disponível durante o modo demonstração.</li>
+    </ul>
+
+    <h2>5. Uso Adequado</h2>
+    <p>Você concorda em não utilizar o aplicativo para:</p>
+    <ul>
+      <li>Violar leis aplicáveis ou direitos de terceiros;</li>
+      <li>Tentar burlar mecanismos de licenciamento, integridade de backup ou segurança do aplicativo;</li>
+      <li>Distribuir cópias não autorizadas ou realizar engenharia reversa da aplicação.</li>
+    </ul>
+
+    <h2>6. Exclusão de Dados e Encerramento</h2>
+    <p>
+      Você pode excluir todos os dados locais e revogar o acesso ao Google Drive a qualquer momento na
+      <strong>Central de Privacidade</strong> das Configurações. A exclusão de dados locais sem conexão com a internet
+      não remove automaticamente cópias previamente armazenadas no seu Google Drive.
+    </p>
+
+    <h2>7. Limitação de Responsabilidade</h2>
+    <p>
+      O <strong>NM Ranching Manager</strong> é fornecido "no estado em que se encontra". Embora adotemos boas práticas de
+      estabilidade (<code>ErrorBoundary</code>, validação de backups e fallbacks em relatórios), não nos responsabilizamos
+      por perdas indiretas decorrentes de falhas de hardware do dispositivo, exclusão acidental pelo usuário, ausência de
+      backups ou uso inadequado das informações geradas.
+    </p>
+
+    <h2>8. Alterações dos Termos e Atualizações</h2>
+    <p>
+      Estes Termos podem ser atualizados periodicamente para acompanhar novas versões e requisitos legais. O uso contínuo
+      do aplicativo após a publicação de uma versão atualizada constitui aceitação dos novos termos.
+    </p>
+
+    <h2>9. Contato</h2>
+    <p>
+      Para suporte técnico, dúvidas ou solicitações relacionadas a estes Termos, utilize a seção
+      <strong>Fale Conosco</strong> disponível no aplicativo <strong>NM Ranching Manager</strong>.
+    </p>
   </main>
+
+  <footer>
+    &copy; 2026 NM Ranching Manager. Todos os direitos reservados.
+  </footer>
 </body>
 </html>
